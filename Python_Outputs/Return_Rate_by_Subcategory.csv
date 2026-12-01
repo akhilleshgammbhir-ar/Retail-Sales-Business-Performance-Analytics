@@ -1,0 +1,18 @@
+category,sub_category,total_orders,returned_orders,return_rate_percentage
+Furniture,Bookcases,228,15,6.578947368421052
+Furniture,Chairs,591,47,7.952622673434856
+Furniture,Furnishings,919,67,7.290533188248095
+Furniture,Tables,314,30,9.554140127388536
+Office Supplies,Appliances,459,40,8.714596949891067
+Office Supplies,Art,756,46,6.084656084656085
+Office Supplies,Binders,1338,108,8.071748878923767
+Office Supplies,Envelopes,251,13,5.179282868525896
+Office Supplies,Fasteners,226,19,8.4070796460177
+Office Supplies,Labels,348,20,5.747126436781609
+Office Supplies,Paper,1205,99,8.215767634854771
+Office Supplies,Storage,787,53,6.734434561626429
+Office Supplies,Supplies,189,16,8.465608465608465
+Technology,Accessories,718,52,7.242339832869081
+Technology,Copiers,70,5,7.142857142857142
+Technology,Machines,114,13,11.403508771929824
+Technology,Phones,826,71,8.595641646489103
